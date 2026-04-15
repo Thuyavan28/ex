@@ -35,6 +35,12 @@ A full-stack **Expense Tracker web application** that helps users track their **
   - Secure user logout
 
 ---
+## 🎥 Demo Video
+
+👉 [Watch Demo](https://drive.google.com/file/d/1Rj_3Fg5-QYiK-gEuTY3lDDBPGGGf4uuU/view?usp=sharing)
+
+---
+
 
 ## 🛠️ Tech Stack
 
